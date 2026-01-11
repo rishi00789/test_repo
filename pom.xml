@@ -13,6 +13,14 @@
     <name>Outdated Spring Boot Application</name>
     <description>Demo project with outdated dependencies for testing OpenRewrite MCP Server</description>
 
+    <licenses>
+        <license>
+            <name>Apache License, Version 2.0</name>
+            <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+
     <!-- Old Spring Boot parent version (2.6.x) -->
     <parent>
         <groupId>org.springframework.boot</groupId>
