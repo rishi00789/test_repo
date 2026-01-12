@@ -98,4 +98,4 @@ After running the upgrade recipes, you should see:
 - JUnit 4 migrated to JUnit 5
 - javax.* imports converted to jakarta.*
 - Security vulnerabilities fixed
-- Dependency versions updated
+- Dependency versions updated    
